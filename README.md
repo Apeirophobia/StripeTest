@@ -23,7 +23,7 @@ node index.js
 
 <h2>Screenshots of the project</h2>
 
-<img source="productCatalog.PNG"/>
-<img source="stripeCheckoutSession.PNG"/>
-<img source="successfulCheckout.PNG"/>
-<img source="stripeCustomerPortal.PNG"/>
+<img src="productCatalog.PNG"/>
+<img src="stripeCheckoutSession.PNG"/>
+<img src="successfulCheckout.PNG"/>
+<img src="stripeCustomerPortal.PNG"/>
