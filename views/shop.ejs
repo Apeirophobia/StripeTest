@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+</head>
+<body>
+    <header>
+        <h1>Product Catalog</h1>
+        <%- include('navbar.ejs') -%>
+    </header>
+
+    <% products.forEach((product) => { %>
+        <div class="product-box">
+            <p class="product-name"><%- product.name -%></p>
+            <p class="product-price"><%- parseInt(product.unit_amount) / 100 -%> €</p>
+            <form class="product-form" action="/checkout/<%- product.id -%>" method="post">
+                <input type="submit" value="Proceed to checkout"/>
+            </form>
+        </div>
+
+    <% }) %>
+
+    <p>---------------------</p>
+    <h1>Plans</h1>
+    <div class="subscription-box">
+        <p class="subscription-name">Starter</p>
+        <p class="subscription-desc">Starter plan for musicianship</p>
+        <p class="subscription-price">10/month</p>
+        <a class="subscription-link" href="/subscribe?plan=starter">Choose Subscription</a>
+
+    </div>
+    
+    <div class="subscription-box">
+        <p class="subscription-name">Pro</p>
+        <p class="subscription-desc">Pro plan for musicianship</p>
+        <p class="subscription-price">40/month</p>
+        <a class="subscription-link" href="/subscribe?plan=pro">Choose Subscription</a>
+
+    </div>
+    
+
+</body>
+</html>

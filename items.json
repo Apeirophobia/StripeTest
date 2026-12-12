@@ -1,0 +1,38 @@
+{
+    "items": [
+        {
+        "price_data": {
+            "currency": "eur",
+            "product_data": {
+                "name": "Node js book"
+            },
+            "unit_amount": 5000
+        },
+        "quantity": 1
+        },
+
+        {
+        "price_data": {
+            "currency": "eur",
+            "product_data": {
+                "name": "Cow Maintenance Book"
+            },
+            "unit_amount": 2000
+        },
+        "quantity": 1
+    },
+
+    {
+        "price_data": {
+            "currency": "eur",
+            "product_data": {
+                "name": "Farming 101"
+            },
+            "unit_amount": 2000
+        },
+        "quantity": 1
+    }]
+}
+    
+
+    

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout result</title>
+</head>
+<body>
+    <% if (valid == true) {%>
+        <p>Checkout valid</p>
+        <form action="/shop" method="get">
+            <input type="submit" value="Back to the Product Catalog">
+        </form>
+    <% } else { %>
+        <p>Checkout invalid</p>
+        <form action="/shop" method="get">
+            <input type="submit" value="Back to the Product Catalog">
+        </form>
+    <% } %>
+    
+    <% if (session && t_subscription) { %>
+        <p> <%- session.subscription.id -%></p>
+        <p> <%- session.subscription.plan.product.id -%></p>
+        <p> <%- session.subscription.plan.product.name -%></p>
+        <p> <%- session.subscription.plan.product.description -%></p>
+    <% } %>
+</body>
+</html>
